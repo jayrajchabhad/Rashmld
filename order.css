@@ -1,0 +1,116 @@
+/* ===== GLOBAL ===== */
+body{
+    font-family: 'Lato', sans-serif;
+    background:#faf9f7;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+.container{
+    flex:1; /* pushes footer down */
+}
+
+/* ===== HEADER TEXT ===== */
+.order-header h2{
+    font-family:'Playfair Display', serif;
+    letter-spacing:1px;
+    font-weight:600;
+    color:#1a1a1a;
+}
+
+.order-header p{
+    font-size:15px;
+    color:#888;
+}
+
+/* ===== GOLD COLOR ===== */
+.text-gold{
+    color:#c6a55c;
+    font-weight:600;
+}
+
+/* ===== TABLE CARD ===== */
+.table-responsive{
+    border-radius:14px;
+    overflow:hidden;
+    background:white;
+    border:1px solid #eee;
+}
+
+/* table header luxury black */
+.table-dark{
+    background:linear-gradient(90deg,#111,#2b2b2b);
+    color:white;
+    font-weight:500;
+    letter-spacing:.5px;
+}
+
+/* row hover premium */
+.table-hover tbody tr:hover{
+    background:#faf6ea;
+    transition:.25s;
+}
+
+/* ===== BADGES ===== */
+.badge{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.5px;
+}
+
+/* status colors */
+.status-pending{
+    background:#fff3cd;
+    color:#856404;
+}
+
+.status-delivered{
+    background:#d4edda;
+    color:#155724;
+}
+
+.status-cancelled{
+    background:#f8d7da;
+    color:#721c24;
+}
+
+.status-processing{
+    background:#d1ecf1;
+    color:#0c5460;
+}
+
+/* ===== BUTTONS ===== */
+.btn-outline-secondary{
+    border-radius:20px;
+    padding:4px 12px;
+}
+
+.btn-outline-danger{
+    border-radius:20px;
+    padding:4px 12px;
+}
+
+/* ===== BACK LINK ===== */
+a.text-gold{
+    color:#c6a55c;
+    font-weight:500;
+}
+
+a.text-gold:hover{
+    color:#a88945;
+}
+
+/* ===== EMPTY BOX ===== */
+.alert{
+    border-radius:12px;
+    padding:40px;
+    background:white;
+}
+
+/* ===== FOOTER STICK FIX ===== */
+footer{
+    margin-top:auto;
+}

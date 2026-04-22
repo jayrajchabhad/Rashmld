@@ -1,0 +1,97 @@
+.profile-page {
+    background: #fcfbf7; /* Soft cream pearl */
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.profile-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    padding: 50px;
+    border: 1px solid #e0d5c1; /* Subtle gold border */
+    box-shadow: 0 15px 45px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+/* Decorative Gold Corner */
+.profile-card::before {
+    content: '';
+    position: absolute;
+    top: 10px; left: 10px; right: 10px; bottom: 10px;
+    border: 1px solid #f2e8d5;
+    pointer-events: none;
+}
+
+.card-header h2 {
+    font-family: 'Playfair Display', serif; /* Or your brand serif */
+    text-align: center;
+    color: #1a2a40; /* Match your footer blue */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.gold-divider {
+    height: 2px;
+    width: 60px;
+    background: #d4af37; /* Metallic Gold */
+    margin: 0 auto 40px;
+}
+
+/* Responsive Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.info-item label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #999;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-item p {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 8px;
+}
+
+.full-width { grid-column: span 2; }
+
+/* Buttons */
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.btn-back { color: #1a2a40; text-decoration: none; font-size: 14px; }
+.btn-logout { 
+    background: #1a2a40; 
+    color: #fff; 
+    padding: 10px 25px; 
+    text-decoration: none; 
+    font-size: 14px;
+    transition: 0.3s;
+}
+.btn-logout:hover { background: #d4af37; }
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .info-grid { grid-template-columns: 1fr; }
+    .full-width { grid-column: span 1; }
+    .profile-card { padding: 30px 20px; }
+}

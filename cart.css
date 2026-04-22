@@ -1,0 +1,39 @@
+    :root {
+        --gold: #b08a2e;
+        --navy: #1a2a40;
+    }
+
+    /* Cart Specifics */
+    .cart-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border: 1px solid #eee;
+        transition: transform 0.3s ease;
+    }
+    
+    .cart-img:hover { transform: scale(1.05); }
+
+    .text-gold { color: var(--gold); }
+
+    /* Custom Luxury Button */
+    .btn-gold-luxury {
+        background-color: var(--navy);
+        color: white;
+        border-radius: 0;
+        text-transform: uppercase;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: 0.3s;
+    }
+
+    .btn-gold-luxury:hover {
+        background-color: var(--gold);
+        color: white;
+    }
+
+    /* Remove standard table borders for a cleaner look */
+    .table > :not(caption) > * > * {
+        padding: 1.5rem 0.5rem;
+        box-shadow: none !important;
+    }

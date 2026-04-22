@@ -1,0 +1,154 @@
+/* --- 1. Import Elegant Serif Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+    /* Rose Gold & Pearl Palette */
+    --rose-gold: #b76e79;
+    --rose-gold-gradient: linear-gradient(135deg, #dfa5b0, #b76e79);
+    --pearl-bg: #fdfcfb;
+    --card-white: #ffffff;
+    --text-charcoal: #4a4a4a;
+    --text-soft: #777777;
+    --border-soft: #f0e6e6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--pearl-bg);
+    /* Subtle paper texture pattern effect */
+    background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%); 
+    background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+    background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- The Elegant Card --- */
+.profile-container {
+    background: var(--card-white);
+    width: 100%;
+    max-width: 500px;
+    padding: 60px 40px;
+    /* Soft, diffused shadow for a floating effect */
+    box-shadow: 0 20px 60px rgba(183, 110, 121, 0.15); 
+    text-align: center;
+    position: relative;
+    border: 1px solid white;
+}
+
+/* Decorative Border Frame inside the card */
+.profile-container::after {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    border: 1px solid var(--border-soft);
+    pointer-events: none; /* Let clicks pass through */
+    z-index: 0;
+}
+
+/* Ensure content sits above the decorative border */
+.profile-container > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Headings --- */
+.profile-container h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-charcoal);
+    font-size: 42px; /* Large and dramatic */
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+/* --- Home Link --- */
+.home-link {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--rose-gold);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.home-link:hover {
+    border-bottom: 1px solid var(--rose-gold);
+}
+
+/* --- Profile Info Section --- */
+.profile-info {
+    text-align: left;
+    margin-bottom: 50px;
+    padding: 0 10px;
+}
+
+.profile-info p {
+    padding: 15px 0;
+    border-bottom: 1px dashed var(--border-soft); /* Dotted line feels like stationery */
+    color: var(--text-soft);
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile-info strong {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-charcoal);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* --- Logout Button --- */
+.logout-btn {
+    display: inline-block;
+    background: var(--card-white);
+    color: var(--rose-gold);
+    text-decoration: none;
+    padding: 12px 40px;
+    border: 1px solid var(--rose-gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    transition: all 0.4s ease;
+}
+
+.logout-btn:hover {
+    background: var(--rose-gold);
+    color: white;
+    box-shadow: 0 5px 15px rgba(183, 110, 121, 0.3);
+}
+
+/* --- Responsive --- */
+@media (max-width: 480px) {
+    .profile-container {
+        padding: 40px 20px;
+    }
+    .profile-container::after {
+        top: 10px; left: 10px; right: 10px; bottom: 10px;
+    }
+    .profile-info p {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}

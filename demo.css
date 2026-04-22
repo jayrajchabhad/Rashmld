@@ -1,0 +1,58 @@
+:root {
+    --navy: #0b1c2d;
+    --gold: #d4af37;
+}
+
+body {
+    background:
+        linear-gradient(135deg, rgba(8,22,35,0.75), rgba(11,28,45,0.85)),
+        url("images/background.jpg") center/cover no-repeat;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center; /* Vertical center */
+    justify-content: center; /* Horizontal center */
+    padding: 20px;
+}
+
+/* WRAPPER FIX - Full Laptop Size with Side Image */
+.register-wrapper {
+    width: 1000px; /* Large width for laptop screens */
+    height: 700px; /* Fixed height to keep it consistent */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    display: flex; /* Side-by-side layout */
+    flex-direction: row; 
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Add this to create the left-side image like your login page */
+.register-image {
+    flex: 1;
+    background: url("images/ring.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 28, 45, 0.7); /* Dark overlay */
+}
+
+.register-form {
+    flex: 1.2; /* Form takes slightly more space */
+    padding: 40px;
+    background: transparent;
+    overflow-y: auto; /* Allows scrolling if form is long */
+}
+

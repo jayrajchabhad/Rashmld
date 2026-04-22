@@ -1,0 +1,235 @@
+:root {
+    --navy: #0b1c2d;
+    --cream: #f5f0e6;
+    --gold: #d4af37;
+    --gold-dark: #c9a230;
+    --dark: #111;
+    --gray: #555;
+}
+
+/* ================= RESET ================= */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background: linear-gradient(135deg, #0f2a44, var(--navy));
+    color: var(--cream);
+    padding: 28px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 36px;
+    color: var(--gold);
+    letter-spacing: 1.2px;
+}
+
+.header h4 {
+    font-weight: 300;
+    opacity: 0.85;
+    margin-top: 6px;
+}
+
+/* ================= NAVIGATION ================= */
+.nav-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--cream);
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ================= PAGE TITLE ================= */
+.page-title {
+    text-align: center;
+    margin: 50px 0 25px;
+}
+
+.page-title h2 {
+    font-size: 32px;
+    color: var(--navy);
+}
+
+/* ================= PRODUCTS ================= */
+.products {
+    padding: 40px 20px;
+}
+
+.product-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+}
+
+.product-link,
+.product-link:visited {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ================= PRODUCT CARD ================= */
+.product-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+    transition: transform 0.5s ease;
+}
+
+.product-card h3 {
+    padding: 14px 10px 6px;
+    font-size: 18px;
+    color: var(--dark);
+}
+
+.product-card p {
+    font-size: 14px;
+    color: var(--gray);
+    margin: 4px 12px;
+}
+
+/* ================= BUTTON ================= */
+.product-card .btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 22px;
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.product-card .btn:hover {
+    background: var(--gold-dark);
+    transform: scale(1.05);
+}
+
+/* ================= HOVER EFFECTS ================= */
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.18);
+}
+
+.product-card:hover img {
+    transform: scale(1.12);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 60px 20px 25px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: var(--cream);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .page-title h2 {
+        font-size: 26px;
+    }
+}
